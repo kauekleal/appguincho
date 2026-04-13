@@ -1,0 +1,119 @@
+ion-content {
+  --background: radial-gradient(circle at top left, #1a0808 0%, #0d0d0d 100%);
+  --color: #ffffff;
+}
+
+.login-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  padding: 20px;
+}
+
+.logo-wrapper {
+  margin-top: 10%;
+  margin-bottom: 2rem;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.05); /* very subtle backplate */
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-wrapper img {
+  width: 100%;
+  height: auto;
+  border-radius: 50%; /* if logo naturally fits in a circle */
+}
+
+.login-form {
+  width: 100%;
+  max-width: 400px;
+  background: rgba(30, 30, 30, 0.6);
+  padding: 2.5rem 1.5rem;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+}
+
+.welcome-text {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: #fff;
+}
+
+.subtitle {
+  color: #aaa;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.custom-input {
+  --background: rgba(0, 0, 0, 0.2);
+  --border-radius: 10px;
+  --padding-start: 15px;
+  margin-bottom: 20px;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+  border: 1px solid transparent;
+  transition: 0.3s;
+}
+
+.custom-input:focus-within {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.custom-input ion-icon {
+  color: #888;
+  margin-right: 10px;
+}
+
+.custom-input ion-input {
+  --color: #fff;
+  --placeholder-color: #666;
+}
+
+.forgot-password {
+  text-align: right;
+  margin-bottom: 25px;
+  margin-top: -5px;
+
+  a {
+    color: #b0bec5;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+  }
+}
+
+.login-btn {
+  --background: linear-gradient(135deg, #e60000 0%, #8d0000 100%);
+  --background-hover: #ff0f0f;
+  --color: #fff;
+  --box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-top: 10px;
+  margin-bottom: 25px;
+}
+
+.register-text {
+  text-align: center;
+  color: #888;
+  font-size: 14px;
+
+  a {
+    color: #fff;
+    font-weight: bold;
+    text-decoration: underline;
+  }
+}

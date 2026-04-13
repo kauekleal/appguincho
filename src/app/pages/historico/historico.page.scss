@@ -1,0 +1,72 @@
+ion-content {
+  --background: radial-gradient(circle at top left, #140505 0%, #0a0a0a 100%);
+  --color: #ffffff;
+}
+
+.transparent-toolbar {
+  --background: transparent;
+  --border-color: transparent;
+  color: #fff;
+  ion-title {
+    font-weight: bold;
+    font-size: 20px;
+  }
+}
+
+.dark-segment {
+  --background: rgba(0,0,0,0.3);
+  margin: 10px;
+  border-radius: 10px;
+  
+  ion-segment-button {
+    --indicator-color: rgba(255, 255, 255, 0.1);
+    color: #aaa;
+    --color-checked: #fff;
+    font-weight: bold;
+  }
+}
+
+.transparent-list {
+  background: transparent;
+}
+
+.glass-item {
+  --background: rgba(30, 30, 30, 0.4);
+  --border-radius: 12px;
+  margin-bottom: 10px;
+  --border-color: transparent;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px);
+  --padding-start: 15px;
+
+  h3 {
+    color: #fff;
+    font-weight: 600;
+    margin-bottom: 3px;
+  }
+  p {
+    color: #aaa;
+    font-size: 13px;
+  }
+}
+
+.valor-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  .valor {
+    font-weight: bold;
+    font-size: 15px;
+  }
+}
+
+.txt-danger { color: #ff4961; }
+.txt-success { color: #2dd36f; }
+
+.empty-state {
+  text-align: center;
+  color: #666;
+  margin-top: 40px;
+  font-style: italic;
+}

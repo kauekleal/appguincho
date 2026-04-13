@@ -1,2 +1,40 @@
-// For information on how to create your own theme, please refer to:
-// https://ionicframework.com/docs/theming/
+/** Ionic Variables and Color Palette for Red & Black Theme **/
+:root {
+  /** primary **/
+  --ion-color-primary: #e60000;
+  --ion-color-primary-rgb: 230,0,0;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255,255,255;
+  --ion-color-primary-shade: #cb0000;
+  --ion-color-primary-tint: #e91a1a;
+
+  /** secondary **/
+  --ion-color-secondary: #ff0f0f;
+  --ion-color-secondary-rgb: 255,15,15;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255,255,255;
+  --ion-color-secondary-shade: #e00d0d;
+  --ion-color-secondary-tint: #ff2727;
+
+  /** tertiary **/
+  --ion-color-tertiary: #a00000;
+  --ion-color-tertiary-rgb: 160,0,0;
+  --ion-color-tertiary-contrast: #ffffff;
+  --ion-color-tertiary-contrast-rgb: 255,255,255;
+  --ion-color-tertiary-shade: #8d0000;
+  --ion-color-tertiary-tint: #aa1a1a;
+
+  /* background black */
+  --ion-background-color: #111111;
+  --ion-text-color: #ffffff;
+
+  /* menu config */
+  --ion-menu-background: #111111;
+}
+
+body.dark {
+  --ion-color-primary: #e60000;
+  --ion-color-secondary: #ff0f0f;
+  --ion-background-color: #111111;
+  --ion-text-color: #ffffff;
+}
