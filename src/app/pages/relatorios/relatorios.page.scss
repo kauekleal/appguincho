@@ -1,0 +1,120 @@
+ion-content {
+  --background: radial-gradient(circle at top left, #1a1a1a 0%, #000000 100%);
+  --color: var(--ion-text-color);
+}
+
+.transparent-toolbar {
+  --background: transparent;
+  --border-color: transparent;
+  color: #fff;
+  ion-title {
+    font-weight: bold;
+    font-size: 20px;
+  }
+}
+
+h1, h2, h3, h4, h5, p {
+  color: var(--ion-text-color);
+  margin: 0;
+}
+
+.resumo-grid {
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.mini-card {
+  background: var(--app-card-bg);
+  border-radius: 12px;
+  padding: 15px 10px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  
+  p {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    font-weight: bold;
+  }
+
+  h3 {
+    font-size: 16px;
+    font-weight: 800;
+  }
+  
+  h3.negative {
+    color: var(--ion-color-primary) !important;
+  }
+}
+
+.lucro h3 { color: #bbff00; }
+.receita h3 { color: #00d2ff; }
+.despesa h3 { color: #ffd900; }
+
+.glass-card {
+  background: var(--app-card-bg);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  margin-bottom: 1.5rem;
+  height: 100%;
+
+  ion-card-title {
+    color: var(--ion-text-color);
+    font-size: 18px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    
+    ion-icon {
+      font-size: 22px;
+      color: var(--ion-color-primary);
+    }
+  }
+}
+
+.doughnut-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-height: 250px; 
+}
+
+.modal-content-dark {
+  --background: #121212;
+}
+
+.modal-form {
+  margin-top: 20px;
+}
+
+.glass-input {
+  --background: var(--app-input-bg);
+  --border-radius: 10px;
+  --padding-start: 15px;
+  margin-bottom: 20px;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+
+  ion-label {
+    color: #888 !important;
+    font-size: 14px;
+    margin-top: 10px;
+  }
+
+  ion-input, ion-select {
+    color: #fff;
+    --placeholder-color: #666;
+  }
+}
+
+.save-bg-btn {
+  margin-top: 30px;
+  height: 50px;
+  font-weight: bold;
+}
