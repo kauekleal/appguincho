@@ -1,0 +1,127 @@
+ion-content {
+  --background: radial-gradient(circle at top left, #1a1a1a 0%, #000000 100%);
+  --color: var(--ion-text-color);
+}
+
+.login-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  padding: 20px;
+}
+
+.logo-wrapper {
+  margin-top: 10%;
+  margin-bottom: 2rem;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.03);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo-wrapper img {
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+}
+
+.login-form {
+  width: 100%;
+  max-width: 400px;
+  background: var(--app-card-bg);
+  padding: 2.5rem 1.5rem;
+  border-radius: var(--app-radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+}
+
+.welcome-text {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: var(--ion-text-color);
+}
+
+.subtitle {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 15px;
+  margin-bottom: 28px;
+}
+
+.custom-input {
+  --background: var(--app-input-bg);
+  --border-radius: 10px;
+  --padding-start: 15px;
+  margin-bottom: 20px;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: 0.3s;
+}
+
+.custom-input:focus-within {
+  border: 1px solid var(--ion-color-primary);
+}
+
+.custom-input ion-icon {
+  color: var(--ion-color-primary);
+  margin-right: 10px;
+}
+
+.custom-input ion-input {
+  --color: #fff;
+  --placeholder-color: rgba(255, 255, 255, 0.5);
+}
+
+.forgot-password {
+  text-align: right;
+  margin-bottom: 25px;
+  margin-top: -5px;
+
+  a {
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.2s ease;
+  }
+
+  a:hover {
+    color: var(--ion-color-primary);
+  }
+}
+
+.login-btn {
+  --background: linear-gradient(135deg, var(--ion-color-primary) 0%, #cc5f00 100%);
+  --background-hover: var(--ion-color-primary-shade);
+  --color: #fff;
+  --box-shadow: 0 4px 15px rgba(255, 122, 0, 0.35);
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-top: 10px;
+  margin-bottom: 25px;
+  height: 52px;
+}
+
+.register-text {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+
+  a {
+    color: var(--ion-color-primary);
+    font-weight: bold;
+    text-decoration: underline;
+  }
+}
