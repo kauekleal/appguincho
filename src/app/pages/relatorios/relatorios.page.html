@@ -100,12 +100,12 @@
           
           <ion-item class="custom-input glass-input" lines="none">
             <ion-label position="stacked">Valor (R$)</ion-label>
-            <ion-input type="number" [(ngModel)]="formDespesa.valor" placeholder="Ex: 150.00"></ion-input>
+            <ion-input type="number" [(ngModel)]="formDespesa.valor" placeholder="Ex:"></ion-input>
           </ion-item>
 
           <ion-item class="custom-input glass-input" lines="none">
             <ion-label position="stacked">Descrição (Opcional)</ion-label>
-            <ion-input type="text" [(ngModel)]="formDespesa.descricao" placeholder="Ex: Rota 116"></ion-input>
+            <ion-input type="text" [(ngModel)]="formDespesa.descricao" placeholder="Ex: "></ion-input>
           </ion-item>
 
           <ion-button expand="block" color="danger" class="save-bg-btn" (click)="salvarDespesa()">
@@ -121,7 +121,7 @@
     <ng-template>
       <ion-header class="ion-no-border">
         <ion-toolbar class="transparent-toolbar">
-          <ion-title>Novo Frete / Serviço</ion-title>
+          <ion-title>Novo Frete Serviço</ion-title>
           <ion-buttons slot="end">
             <ion-button (click)="isGuinchadaModalOpen = false">Fechar</ion-button>
           </ion-buttons>
@@ -131,12 +131,12 @@
         <div class="modal-form">
           <ion-item class="custom-input glass-input" lines="none">
             <ion-label position="stacked">Valor do Frete (R$)</ion-label>
-            <ion-input type="number" [(ngModel)]="formGuinchada.valor" placeholder="Ex: 400.00"></ion-input>
+            <ion-input type="number" [(ngModel)]="formGuinchada.valor" placeholder="Ex: "></ion-input>
           </ion-item>
 
           <ion-item class="custom-input glass-input" lines="none">
-            <ion-label position="stacked">Descrição (Placa ou Cliente)</ion-label>
-            <ion-input type="text" [(ngModel)]="formGuinchada.descricao" placeholder="Ex: ABC-1234"></ion-input>
+            <ion-label position="stacked">Descrição</ion-label>
+            <ion-input type="text" [(ngModel)]="formGuinchada.descricao" placeholder="Ex:"></ion-input>
           </ion-item>
 
           <ion-button expand="block" color="success" class="save-bg-btn" (click)="salvarGuinchada()">
